@@ -11,7 +11,7 @@ Although you can write one from scratch, usually its easier find an existing fea
 ### :arrow_down: Install the DContainer CLI tool
 
 ```sh
-pipx install dcontainer[generate]
+pipx install dcontainer
 ```
 
 ### :building_construction: Generate
@@ -19,7 +19,7 @@ pipx install dcontainer[generate]
 Use `dcontainer` in order to generate a feature src and test folders by using the `dcontainer feature generate` command
 
 ```sh
-dcontainer feature generate [OPTIONS]
+dcontainer generate devcontainer-feature [OPTIONS]
                                                         FEATURE_DEFINITION
                                                         OUTPUT_DIR
 
